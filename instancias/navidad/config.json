@@ -1,0 +1,13 @@
+{
+  "id": "navidad",
+  "name": "Navidad",
+  "description": "Instancia de Navidad de Penguin Studio.",
+  "studio": "Penguin Studio",
+  "visibility": "public",
+  "version": "1.0.0",
+  "minecraft": "1.21.1",
+  "loader": "Fabric 0.20.1",
+  "package": "instance.ppack",
+  "packageSha256": "b07318b977c11a0b108c1a550ca9621a622060d80d6a51e53c0e11104c121291",
+  "updatedAt": "2026-12-19T10:13:45.849Z"
+}
