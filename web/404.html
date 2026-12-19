@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <base href="/penguinstudio/">
+    <script>document.documentElement.className += ' js';</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0a1524">
+    <title>Te has perdido en la nieve, Penguin Studio</title>
+    <meta name="description" content="Esta página no existe.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:site_name" content="Penguin Studio">
+    <meta property="og:title" content="Te has perdido en la nieve, Penguin Studio">
+    <meta property="og:description" content="Esta página no existe.">
+    <meta property="og:image" content="assets/penguin-logo.png">
+    <link rel="icon" href="assets/penguin-logo.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/frost.css">
+    <link rel="stylesheet" href="css/studio.css">
+</head>
+<body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <canvas id="snow" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html" aria-label="Penguin Studio, inicio">
+                <img src="assets/penguin-logo-white.png" alt="" width="28" height="28">
+                Penguin <span>Studio</span>
+            </a>
+            <nav class="nav" id="site-nav" aria-label="Navegación principal">
+                <a href="index.html">Inicio</a>
+                <a href="eventos.html">Eventos</a>
+                <a href="equipo.html">Equipo</a>
+                <a class="btn" href="launcher/index.html">Penguin Launcher</a>
+            </nav>
+            <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button>
+        </div>
+    </header>
+
+    <main id="contenido">
+        <section class="hero lost" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <p class="meta">Error 404</p>
+                <h1 class="display" id="hero-title">Te has perdido en la nieve</h1>
+                <p class="lead">Esta página no existe o se la llevó una ventisca. Vuelve al campamento base.</p>
+                <div class="actions"><a class="btn btn-lg" href="index.html">Volver al inicio</a><a class="btn btn-lg btn-quiet" href="launcher/index.html">Penguin Launcher</a></div>
+            </div>
+            <div class="hero-scene" aria-hidden="true">
+            <svg viewBox="0 0 1440 600" preserveAspectRatio="xMaxYMax slice">
+                <defs>
+                    <linearGradient id="drift" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0" stop-color="#e6eff8"/><stop offset=".3" stop-color="#c3d4e6"/><stop offset=".68" stop-color="#4f6f95"/><stop offset="1" stop-color="#0a1524"/>
+                    </linearGradient>
+                </defs>
+                <g class="layer" data-depth="0.42" data-shift="10"><circle cx="1100" cy="300" r="132" fill="#e2ebf5"/>
+                <circle cx="1052" cy="236" r="16" fill="#d2dfec"/><circle cx="1150" cy="222" r="9" fill="#d2dfec"/><circle cx="1012" cy="300" r="7" fill="#d2dfec"/></g>
+                <g class="layer" data-depth="0.28" data-shift="18"><path fill="#16304f" d="M0 420 110 360l80 32 110-92 80 50 90-64 90 74 80-30 120 72 100-64 100 42 60 30 80 20 80-25 70-55 90 32 100-42v270H0Z"/>
+                <path fill="#58789c" d="m300 300 40 25-14-5-12 10-14-8-14 9-16-6zm170-14 30 25-12-4-12 9-11-8-10 8-20-6zm780 64 26 16-12-2-10 8-10-6-14 4z"/></g>
+                <g class="layer" data-depth="0.14" data-shift="28"><path fill="#0f2340" d="M0 470c120-30 220-50 330-24s190 54 310 16 220-54 340-22 240 52 460 12v148H0Z"/></g>
+                <g class="layer" data-depth="0" data-shift="40"><path fill="url(#drift)" d="M0 540c160-28 300-40 460-24s300 32 440-8 160-38 220-38 180 18 320 30v100H0Z"/>
+                <ellipse cx="1100" cy="473" rx="54" ry="6" fill="#9db2c9"/>
+                <image href="assets/penguin-scene.png" x="1036" y="319" width="128" height="155"/></g>
+            </svg>
+        </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <svg class="snow-ground" viewBox="0 0 1440 96" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 52c120-26 240-34 360-16s240 34 360 16 240-42 360-34 240 26 360 8v70H0Z"/><path fill="currentColor" d="M0 76c160-18 300-10 440 4s300 12 460-4 300-22 540 0v20H0Z"/></svg>
+        <div class="footer-inner">
+            <div>
+                <a class="brand" href="index.html"><img src="assets/penguin-logo-white.png" alt="" width="28" height="28">Penguin <span>Studio</span></a>
+                <p>Eventos y mundos multijugador de Minecraft, hechos por un equipo pequeño.</p>
+            </div>
+            <div class="footer-col">
+                <h2>Estudio</h2>
+                <a href="index.html#estudio">El estudio</a>
+                <a href="eventos.html">Eventos</a>
+                <a href="equipo.html">Equipo</a>
+            </div>
+            <div class="footer-col">
+                <h2>Juega</h2>
+                <a href="launcher/index.html">Penguin Launcher</a>
+                <a href="launcher/index.html#descargar">Descargar</a>
+                <a href="https://github.com/EricReck/penguinstudio" rel="noopener">GitHub</a>
+            </div>
+        </div>
+        <p class="footer-bottom">© <span data-year>2026</span> Penguin Studio. No afiliado con Mojang ni Microsoft.</p>
+    </footer>
+
+    <script src="js/frost.js" defer></script>
+</body>
+</html>

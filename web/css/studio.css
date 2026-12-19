@@ -1,0 +1,103 @@
+/* ==========================================================================
+   Penguin Studio · web del estudio
+   ========================================================================== */
+
+/* ---------- Portada: el pingüino contra la luna, sobre un ventisquero ---------- */
+.hero {
+    position: relative; min-height: max(640px, 100svh); overflow: hidden;
+    padding: clamp(136px, 20vh, 200px) 0 0;
+    background: linear-gradient(180deg, #08142a 0%, #0c1e3a 55%, #12294a 100%);
+}
+.hero-copy { position: relative; z-index: 2; width: var(--wrap); margin: 0 auto; }
+.hero-copy .display { max-width: 13ch; }
+.hero-copy .lead { margin-top: 24px; max-width: 46ch; }
+.hero-copy .actions { margin-top: 32px; }
+.hero-scene { position: absolute; inset: auto 0 0; z-index: 1; width: 100%; height: min(62vh, 600px); }
+.hero-scene svg { width: 100%; height: 100%; }
+
+/* ---------- El estudio ---------- */
+.about { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: clamp(40px, 7vw, 112px); align-items: start; }
+.about .title { margin-bottom: 24px; }
+.facts { display: grid; border-top: 1px solid var(--line); }
+.facts div { display: grid; grid-template-columns: 96px 1fr; align-items: baseline; gap: 16px; padding: 20px 0; border-bottom: 1px solid var(--line); }
+.facts dt { font-size: 44px; font-weight: 500; line-height: 1; letter-spacing: -.02em; }
+.facts dd { color: var(--text-2); }
+
+/* ---------- Evento destacado: 12 bloques de hielo ---------- */
+.event {
+    display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+    border-radius: var(--r-panel); background: var(--s1); border: 1px solid var(--line);
+}
+.event-art {
+    display: grid; place-items: center; padding: clamp(32px, 5vw, 56px);
+    border-radius: var(--r-panel) 0 0 var(--r-panel);
+    background: linear-gradient(180deg, #0d2140 0%, #11294d 100%);
+}
+.ice-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; width: min(100%, 400px); }
+.ice-block {
+    position: relative; aspect-ratio: 1; display: grid; place-items: center;
+    border-radius: 8px;
+    color: rgba(7, 16, 28, .62); font-size: 20px; font-weight: 500;
+    background: linear-gradient(180deg, #d6e6f5 0 18%, #a9c6e2 18% 100%);
+    box-shadow: inset 0 -6px 0 rgba(40, 84, 130, .28), inset 0 1px 0 rgba(255, 255, 255, .7), 0 6px 12px -6px rgba(0, 0, 0, .5);
+}
+.ice-block::after {
+    /* veta del hielo */
+    content: ""; position: absolute; left: 18%; top: 34%; width: 22%; height: 2px; border-radius: 2px;
+    background: rgba(255, 255, 255, .55); transform: rotate(-18deg);
+}
+.ice-block:nth-child(3n + 2) { background: linear-gradient(180deg, #cfe1f3 0 18%, #9dbddc 18% 100%); }
+.ice-block:nth-child(4n + 3) { background: linear-gradient(180deg, #dbe9f6 0 18%, #b3cde6 18% 100%); }
+.event-copy { padding: clamp(32px, 5vw, 56px); display: grid; align-content: center; gap: 16px; }
+.event-copy p { color: var(--text-2); }
+.status { display: inline-flex; align-items: center; gap: 8px; color: var(--text-2); font-size: 14px; }
+.status::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+.event-facts { display: flex; flex-wrap: wrap; gap: 8px 24px; color: var(--text-3); font-size: 14px; }
+.event-copy .actions { margin-top: 8px; }
+
+/* ---------- Equipo ---------- */
+.team { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; }
+.member { display: grid; gap: 4px; }
+.member-avatar {
+    display: grid; place-items: center; aspect-ratio: 1; margin-bottom: 12px;
+    border-radius: var(--r-card); background: var(--s2); border: 1px solid var(--line);
+    color: var(--text); font-size: 40px; font-weight: 500;
+}
+.member strong { font-size: 18px; }
+.member span { color: var(--text-3); font-size: 15px; }
+
+/* ---------- Llamada al launcher ---------- */
+.launcher-cta { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(40px, 6vw, 96px); align-items: center; }
+.launcher-cta .lead { margin-top: 20px; }
+.launcher-cta .actions { margin-top: 32px; }
+.launcher-cta .meta { margin-top: 16px; }
+
+/* ---------- Subpáginas ---------- */
+.page-hero { width: var(--wrap); margin: 0 auto; padding: 176px 0 24px; }
+.page-hero .display { max-width: 16ch; }
+.page-hero .lead { margin-top: 24px; }
+.page-hero + .section { padding-top: 56px; }
+
+/* ---------- 404 ---------- */
+.lost .hero-copy .display { max-width: 12ch; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1000px) {
+    .team { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 900px) {
+    .about, .event, .launcher-cta { grid-template-columns: 1fr; }
+    .event-art { border-radius: var(--r-panel) var(--r-panel) 0 0; }
+    .hero-scene { height: 46vh; }
+}
+@media (max-width: 700px) {
+    .hero { min-height: 0; padding-top: 120px; }
+    .hero-scene { position: relative; height: 320px; margin-top: 24px; }
+}
+@media (max-width: 560px) {
+    .team { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .ice-grid { gap: 8px; }
+    .ice-block { font-size: 16px; }
+    .facts div { grid-template-columns: 72px 1fr; }
+    .facts dt { font-size: 36px; }
+}

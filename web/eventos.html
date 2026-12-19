@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <script>document.documentElement.className += ' js';</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0a1524">
+    <title>Eventos, Penguin Studio</title>
+    <meta name="description" content="Los eventos de Penguin Studio y las instancias que ya puedes jugar desde Penguin Launcher.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:site_name" content="Penguin Studio">
+    <meta property="og:title" content="Eventos, Penguin Studio">
+    <meta property="og:description" content="Los eventos de Penguin Studio y las instancias que ya puedes jugar desde Penguin Launcher.">
+    <meta property="og:image" content="assets/penguin-logo.png">
+    <link rel="icon" href="assets/penguin-logo.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/frost.css">
+    <link rel="stylesheet" href="css/studio.css">
+</head>
+<body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <canvas id="snow" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html" aria-label="Penguin Studio, inicio">
+                <img src="assets/penguin-logo-white.png" alt="" width="28" height="28">
+                Penguin <span>Studio</span>
+            </a>
+            <nav class="nav" id="site-nav" aria-label="Navegación principal">
+                <a href="index.html">Inicio</a>
+                <a href="eventos.html" aria-current="page">Eventos</a>
+                <a href="equipo.html">Equipo</a>
+                <a class="btn" href="launcher/index.html">Penguin Launcher</a>
+            </nav>
+            <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button>
+        </div>
+    </header>
+
+    <main id="contenido">
+        <section class="page-hero" aria-labelledby="page-title">
+            <h1 class="display" id="page-title">Eventos para jugar en comunidad</h1>
+            <p class="lead">Lo que estamos preparando y las instancias que ya puedes jugar desde Penguin Launcher.</p>
+        </section>
+
+        <section class="section" aria-label="Evento en desarrollo">
+            <article class="event snowcap" data-reveal>
+                <div class="event-art" aria-hidden="true"><div class="ice-grid" data-ice-grid></div></div>
+                <div class="event-copy">
+                    <span class="status">En desarrollo</span>
+                    <h3 class="title">Christmas Showdown</h3>
+                    <p>Un evento navideño con 12 juegos ambientados en la Navidad. Estamos trabajando en los desafíos y preparando el mundo para recibir a la comunidad. Cuando esté listo aparecerá en la pestaña Descubrir de Penguin Launcher.</p>
+                    <div class="event-facts"><span>12 juegos</span><span>Temática navideña</span><span>Multijugador</span></div>
+                    
+                </div>
+            </article>
+        </section>
+
+        <section class="section" style="padding-top:0" aria-labelledby="live-title">
+            <div class="section-head" data-reveal>
+                <h2 class="title" id="live-title">Disponibles en Penguin Launcher</h2>
+                <a class="text-link" href="launcher/index.html#descargar">Descargar el launcher</a>
+            </div>
+            <div class="live-grid" id="live-instances" aria-live="polite">
+                <p class="live-empty">Cargando eventos</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <svg class="snow-ground" viewBox="0 0 1440 96" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 52c120-26 240-34 360-16s240 34 360 16 240-42 360-34 240 26 360 8v70H0Z"/><path fill="currentColor" d="M0 76c160-18 300-10 440 4s300 12 460-4 300-22 540 0v20H0Z"/></svg>
+        <div class="footer-inner">
+            <div>
+                <a class="brand" href="index.html"><img src="assets/penguin-logo-white.png" alt="" width="28" height="28">Penguin <span>Studio</span></a>
+                <p>Eventos y mundos multijugador de Minecraft, hechos por un equipo pequeño.</p>
+            </div>
+            <div class="footer-col">
+                <h2>Estudio</h2>
+                <a href="index.html#estudio">El estudio</a>
+                <a href="eventos.html">Eventos</a>
+                <a href="equipo.html">Equipo</a>
+            </div>
+            <div class="footer-col">
+                <h2>Juega</h2>
+                <a href="launcher/index.html">Penguin Launcher</a>
+                <a href="launcher/index.html#descargar">Descargar</a>
+                <a href="https://github.com/EricReck/penguinstudio" rel="noopener">GitHub</a>
+            </div>
+        </div>
+        <p class="footer-bottom">© <span data-year>2026</span> Penguin Studio. No afiliado con Mojang ni Microsoft.</p>
+    </footer>
+
+    <script src="js/frost.js" defer></script>
+    <script src="js/studio.js" defer></script>
+</body>
+</html>

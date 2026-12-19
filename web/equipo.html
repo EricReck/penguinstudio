@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <script>document.documentElement.className += ' js';</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0a1524">
+    <title>Equipo, Penguin Studio</title>
+    <meta name="description" content="Las personas de Penguin Studio: dirección, desarrollo, arte y construcción.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:site_name" content="Penguin Studio">
+    <meta property="og:title" content="Equipo, Penguin Studio">
+    <meta property="og:description" content="Las personas de Penguin Studio: dirección, desarrollo, arte y construcción.">
+    <meta property="og:image" content="assets/penguin-logo.png">
+    <link rel="icon" href="assets/penguin-logo.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/frost.css">
+    <link rel="stylesheet" href="css/studio.css">
+</head>
+<body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <canvas id="snow" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html" aria-label="Penguin Studio, inicio">
+                <img src="assets/penguin-logo-white.png" alt="" width="28" height="28">
+                Penguin <span>Studio</span>
+            </a>
+            <nav class="nav" id="site-nav" aria-label="Navegación principal">
+                <a href="index.html">Inicio</a>
+                <a href="eventos.html">Eventos</a>
+                <a href="equipo.html" aria-current="page">Equipo</a>
+                <a class="btn" href="launcher/index.html">Penguin Launcher</a>
+            </nav>
+            <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button>
+        </div>
+    </header>
+
+    <main id="contenido">
+        <section class="page-hero" aria-labelledby="page-title">
+            <h1 class="display" id="page-title">Las personas detrás de cada mundo</h1>
+            <p class="lead">Un equipo pequeño con perfiles de dirección, desarrollo, arte y construcción. Como una colonia de pingüinos: juntos aguantamos cualquier ventisca.</p>
+        </section>
+
+        <section class="section" aria-label="Integrantes del equipo">
+            <div class="team">
+                <article class="member" data-reveal><span class="member-avatar" aria-hidden="true">Z</span><strong>Zest</strong><span>Dirección</span></article>
+                <article class="member" data-reveal><span class="member-avatar" aria-hidden="true">E</span><strong>EricReck</strong><span>Desarrollo</span></article>
+                <article class="member" data-reveal><span class="member-avatar" aria-hidden="true">N</span><strong>Nicolas</strong><span>Arte</span></article>
+                <article class="member" data-reveal><span class="member-avatar" aria-hidden="true">N</span><strong>Neov</strong><span>Arte</span></article>
+                <article class="member" data-reveal><span class="member-avatar" aria-hidden="true">A</span><strong>Aguja</strong><span>Construcción</span></article>
+            </div>
+        </section>
+
+        <section class="section" style="padding-top:0" aria-labelledby="roles-title">
+            <div class="section-head" data-reveal><h2 class="title" id="roles-title">Cuatro especialidades, un solo proyecto</h2></div>
+            <div class="rows">
+                <div class="row" data-reveal><h3>Dirección</h3><p>Marca el rumbo de cada evento: la idea, el ritmo y que todo encaje el día del estreno.</p></div>
+                <div class="row" data-reveal><h3>Desarrollo y arte</h3><p>Programamos las mecánicas, el launcher y las herramientas, y damos identidad visual a cada mundo.</p></div>
+                <div class="row" data-reveal><h3>Construcción</h3><p>Levantamos los escenarios bloque a bloque para que explorar sea parte de la diversión.</p></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <svg class="snow-ground" viewBox="0 0 1440 96" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 52c120-26 240-34 360-16s240 34 360 16 240-42 360-34 240 26 360 8v70H0Z"/><path fill="currentColor" d="M0 76c160-18 300-10 440 4s300 12 460-4 300-22 540 0v20H0Z"/></svg>
+        <div class="footer-inner">
+            <div>
+                <a class="brand" href="index.html"><img src="assets/penguin-logo-white.png" alt="" width="28" height="28">Penguin <span>Studio</span></a>
+                <p>Eventos y mundos multijugador de Minecraft, hechos por un equipo pequeño.</p>
+            </div>
+            <div class="footer-col">
+                <h2>Estudio</h2>
+                <a href="index.html#estudio">El estudio</a>
+                <a href="eventos.html">Eventos</a>
+                <a href="equipo.html">Equipo</a>
+            </div>
+            <div class="footer-col">
+                <h2>Juega</h2>
+                <a href="launcher/index.html">Penguin Launcher</a>
+                <a href="launcher/index.html#descargar">Descargar</a>
+                <a href="https://github.com/EricReck/penguinstudio" rel="noopener">GitHub</a>
+            </div>
+        </div>
+        <p class="footer-bottom">© <span data-year>2026</span> Penguin Studio. No afiliado con Mojang ni Microsoft.</p>
+    </footer>
+
+    <script src="js/frost.js" defer></script>
+</body>
+</html>
