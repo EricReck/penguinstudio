@@ -1,0 +1,5 @@
+# Los Penguin Packs son binarios: Git no debe tocar sus finales de línea.
+*.ppack binary
+*.png binary
+*.jpg binary
+*.webp binary
