@@ -9,7 +9,9 @@
   "loader": "Fabric 0.20.1",
   "package": "instance.ppack",
   "packageSha256": "a6c29cf9e545c100784ef4a3c224acca461474b5e8c3ffb77b730e8edef69ffc",
-  "updatedAt": "2026-12-20T11:29:26.374Z",
+  "updatedAt": "2026-12-20T11:30:00.982Z",
+  "logo": "logo.png",
+  "banner": "banner.gif",
   "allowedPlayers": [
     "1527e3baf47e346618c1653c808b10bcadfa3b662aa041d610988c8049c45ce9",
     "1af96c8990f0eb6a968d45d012f98fbdc88e57e2cc2f03ea1046feb678781a02",
