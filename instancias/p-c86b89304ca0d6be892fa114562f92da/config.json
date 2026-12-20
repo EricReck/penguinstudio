@@ -7,5 +7,7 @@
   "minecraft": "1.20.1",
   "package": "instance.ppack",
   "packageSha256": "d6dc84af9c3b9ac75e550fb4e4f22b2df46f52c5427fce0393b2ff10ee8d3ab8",
-  "updatedAt": "2026-12-20T23:42:28.833Z"
+  "updatedAt": "2026-12-20T23:42:47.411Z",
+  "logo": "logo.png",
+  "banner": "banner.jpg"
 }
