@@ -6,6 +6,8 @@
   "visibility": "private",
   "minecraft": "1.20.1",
   "package": "instance.ppack",
-  "packageSha256": "64bdfdd999e45c6778749541b1ab1727b215c9043d261df2659e19add37b6f57",
-  "updatedAt": "2026-12-21T01:50:37.320Z"
+  "packageSha256": "f4892efbf932a6d03089a49cb32d96af4eb82d0741a442db069d5fb0f4baf344",
+  "updatedAt": "2026-12-21T02:43:47.561Z",
+  "logo": "logo.png",
+  "banner": "banner.jpg"
 }
