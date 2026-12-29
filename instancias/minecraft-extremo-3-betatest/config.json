@@ -1,0 +1,13 @@
+{
+  "id": "minecraft-extremo-3-betatest",
+  "name": "Minecraft Extremo 3 Betatest",
+  "studio": "Macacos Studio",
+  "visibility": "public",
+  "minecraft": "1.21.1",
+  "loader": "Fabric 0.20.1",
+  "package": "instance.ppack",
+  "packageSha256": "fecbfefbb8e4ff251fe8304bb780780dc145f3cab38ec495198e503b7b10608d",
+  "updatedAt": "2026-12-29T16:53:04.375Z",
+  "logo": "logo.png",
+  "banner": "banner.gif"
+}
