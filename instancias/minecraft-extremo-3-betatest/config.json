@@ -7,6 +7,7 @@
   "loader": "Fabric 0.20.1",
   "package": "instance.ppack",
   "packageSha256": "c4720d161bc99cd760d94e4625a89611bdf9256c615af82f50b88d3399503f05",
-  "updatedAt": "2026-12-29T16:54:32.219Z",
+  "updatedAt": "2026-12-29T16:54:53.912Z",
+  "logo": "logo.png",
   "banner": "banner.gif"
 }
