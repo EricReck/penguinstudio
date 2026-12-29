@@ -1,0 +1,12 @@
+{
+  "id": "minecraft-extremo-3-betatest",
+  "name": "Minecraft Extremo 3 Betatest",
+  "studio": "Macaco Studio",
+  "visibility": "public",
+  "package": "instance.ppack",
+  "packageSha256": "d5b40d6d36a1bf9d462de6a978b61bbce0d33bf004d4300acf28f460c4baa82a",
+  "packageUrl": "https://github.com/EricReck/penguinstudio/releases/download/modpack-minecraft-extremo-3-betatest/modpack-d5b40d6d36a1bf9d.ppack",
+  "updatedAt": "2026-12-29T18:11:55.508Z",
+  "logo": "logo.png",
+  "banner": "banner.gif"
+}
