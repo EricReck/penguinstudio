@@ -6,8 +6,9 @@
   "minecraft": "1.21.1",
   "loader": "Fabric 0.20.1",
   "package": "instance.ppack",
-  "packageSha256": "7561f039a8e6c91289c5fc39dd8ea48e182bcf3bcafaba66b3d8d91b9da3f7fb",
-  "updatedAt": "2026-12-29T17:03:16.162Z",
+  "packageSha256": "c15bcc5f1a628ad28bd5a93638d599a6ec0b94aadc4e159f1c2ffdc02355a494",
+  "packageUrl": "https://github.com/EricReck/penguinstudio/releases/download/modpack-minecraft-extremo-3-betatest/modpack-c15bcc5f1a628ad2.ppack",
+  "updatedAt": "2026-12-29T18:08:04.875Z",
   "logo": "logo.png",
   "banner": "banner.gif"
 }
