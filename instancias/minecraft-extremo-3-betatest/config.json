@@ -9,10 +9,10 @@
   "package": "instance.ppack",
   "packageSha256": "469d9804041e6eb090c22e06f8808a6c8044d5fa28f951f54e325e2666ba3189",
   "packageUrl": "https://github.com/EricReck/penguinstudio/releases/download/modpack-minecraft-extremo-3-betatest/modpack-469d9804041e6eb0.ppack",
-  "updatedAt": "2026-12-30T17:17:04.105Z",
+  "updatedAt": "2026-12-30T17:19:53.000Z",
   "logo": "logo.png",
   "banner": "banner.gif",
-  "status": "maintenance",
+  "status": "available",
   "maintenancePlayers": [
     "62a3af67444b1c8bea52426e0c4797fce35ed8b2b09f23ac137e5d4c53923ae0",
     "ad81054da9c38392b7f4af95924503fe3ad55a420e02b55ea6ede7f5571442ec"
