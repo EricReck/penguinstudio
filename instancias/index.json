@@ -1,5 +1,7 @@
 {
   "$comment": "Lista de instancias públicas que muestra Penguin Launcher en Descubrir. La genera la herramienta mrpack-to-ppack.",
-  "updatedAt": "2026-12-29T23:02:05.781Z",
-  "instances": []
+  "updatedAt": "2026-12-30T10:34:27.543Z",
+  "instances": [
+    "minecraft-extremo-3-betatest"
+  ]
 }
