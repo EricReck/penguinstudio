@@ -8,8 +8,12 @@
   "loader": "Fabric 0.20.1",
   "package": "instance.ppack",
   "packageSha256": "7cb7c8ff99cda3fa2ed4d523eaa4408ce44cfce4271ae03e4dc1b30847688b10",
-  "updatedAt": "2026-12-30T14:33:32.813Z",
+  "updatedAt": "2026-12-30T14:34:15.133Z",
   "logo": "logo.png",
   "banner": "banner.gif",
-  "status": "maintenance"
+  "status": "maintenance",
+  "maintenancePlayers": [
+    "62a3af67444b1c8bea52426e0c4797fce35ed8b2b09f23ac137e5d4c53923ae0",
+    "ad81054da9c38392b7f4af95924503fe3ad55a420e02b55ea6ede7f5571442ec"
+  ]
 }
