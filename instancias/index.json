@@ -1,5 +1,7 @@
 {
   "$comment": "Lista de instancias públicas que muestra Penguin Launcher en Descubrir. La genera la herramienta mrpack-to-ppack.",
-  "updatedAt": "2026-12-31T00:08:08.091Z",
-  "instances": []
+  "updatedAt": "2027-01-02T00:08:45.326Z",
+  "instances": [
+    "tnt-tag"
+  ]
 }
