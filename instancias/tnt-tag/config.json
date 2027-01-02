@@ -4,12 +4,14 @@
   "studio": "EnderStage Studio",
   "visibility": "public",
   "package": "instance.ppack",
-  "packageSha256": "3e35780968570f0cf84cfd2cf93d2547ca02f5a1720f29c4ba69d5c3d80da2c2",
-  "updatedAt": "2027-01-02T00:24:07.028Z",
+  "packageSha256": "8cc3ae2592b604a3fc4ce78466d12acd96f460ecdc31021e57ed2c66e332c151",
+  "updatedAt": "2027-01-02T00:34:39.520Z",
   "logo": "logo.png",
   "banner": "banner.png",
   "status": "maintenance",
   "maintenancePlayers": [
     "1efc0e3f84cba2d69064c186152bd852c105166a39a4d99a19247ded7aefb2d3"
-  ]
+  ],
+  "minecraft": "1.21.1",
+  "loader": "Fabric 0.18.4"
 }
