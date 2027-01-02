@@ -5,8 +5,11 @@
   "visibility": "public",
   "package": "instance.ppack",
   "packageSha256": "3e35780968570f0cf84cfd2cf93d2547ca02f5a1720f29c4ba69d5c3d80da2c2",
-  "updatedAt": "2027-01-02T00:17:47.561Z",
+  "updatedAt": "2027-01-02T00:24:07.028Z",
   "logo": "logo.png",
   "banner": "banner.png",
-  "status": "closed"
+  "status": "maintenance",
+  "maintenancePlayers": [
+    "1efc0e3f84cba2d69064c186152bd852c105166a39a4d99a19247ded7aefb2d3"
+  ]
 }
