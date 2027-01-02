@@ -1,0 +1,11 @@
+{
+  "id": "tnt-tag",
+  "name": "tnt tag",
+  "studio": "EnderStage Studio",
+  "visibility": "public",
+  "package": "instance.ppack",
+  "packageSha256": "6b71d184909e181933fc80289daf7701ba22e098127fbcdb01c90f410a79dd24",
+  "updatedAt": "2027-01-02T00:08:40.144Z",
+  "logo": "logo.png",
+  "status": "closed"
+}
