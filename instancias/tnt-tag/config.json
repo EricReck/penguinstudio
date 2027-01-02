@@ -5,7 +5,8 @@
   "visibility": "public",
   "package": "instance.ppack",
   "packageSha256": "6b71d184909e181933fc80289daf7701ba22e098127fbcdb01c90f410a79dd24",
-  "updatedAt": "2027-01-02T00:08:40.144Z",
+  "updatedAt": "2027-01-02T00:09:36.486Z",
   "logo": "logo.png",
+  "banner": "banner.png",
   "status": "closed"
 }
